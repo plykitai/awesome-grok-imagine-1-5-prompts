@@ -1,0 +1,43 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-grok-imagine-1-5-prompts",
+  "model_slug": "grok-imagine",
+  "official_model_name": "xAI Grok Imagine Video 1.5",
+  "official_maker": "xAI",
+  "canonical_url": "https://plykit.ai/grok-imagine",
+  "modes": [
+    "text-to-video"
+  ],
+  "credit_summary_en": "Plykit currently lists a starting price of 270 credits. Exact quotes and actual deductions for individual settings are pending reconciliation. Check the displayed quote before submitting.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "s01-cafe",
+      "title_en": "Time a sound cue",
+      "title_zh": "设计声画落点",
+      "mode": "quick-start",
+      "file": "prompts/s01-cafe.md"
+    },
+    {
+      "id": "s02-marble",
+      "title_en": "Plan a complete action",
+      "title_zh": "编排完整动作",
+      "mode": "quick-start",
+      "file": "prompts/s02-marble.md"
+    },
+    {
+      "id": "s03-bottle",
+      "title_en": "Compose a product shot",
+      "title_zh": "设计产品构图",
+      "mode": "quick-start",
+      "file": "prompts/s03-bottle.md"
+    },
+    {
+      "id": "s04-droplet",
+      "title_en": "Inspect macro detail",
+      "title_zh": "观察微距细节",
+      "mode": "quick-start",
+      "file": "prompts/s04-droplet.md"
+    }
+  ]
+}
